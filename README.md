@@ -11,7 +11,9 @@
 
 A single-file web tuner built with pure Neomorphism (Soft UI), smooth 60fps micro-interactions, HLS `.m3u8` live stream playback, offline caching, and 6 aesthetic themes.
 
-[Live Demo](#-quick-start) • [Features](#-features) • [Themes](#-6-curated-themes) • [Shortcuts](#-keyboard-shortcuts)
+🔴 Live: https://satyam2003-dev.github.io/Indian-Radio/Indian-Radio.html
+
+[Live Demo](https://satyam2003-dev.github.io/Indian-Radio/Indian-Radio.html) • [Features](#-features) • [Themes](#-6-curated-themes) • [Shortcuts](#-keyboard-shortcuts)
 
 ---
 
